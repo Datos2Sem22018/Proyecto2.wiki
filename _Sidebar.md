@@ -14,7 +14,7 @@
 
 **Descripción de las Estructuras desarrolladas**
 * [Lista Simple](https://github.com/Datos2Sem22018/Proyecto2/wiki/Lista-Simple)
-* [Graph y Edgge](https://github.com/Datos2Sem22018/Proyecto2/wiki/Graph-y-Edge)
+* [Graph y Edge](https://github.com/Datos2Sem22018/Proyecto2/wiki/Graph-y-Edge)
 
 **Descripción de los Algoritmos utilizados**
 * [Métodos](https://github.com/Datos2Sem22018/Proyecto2/wiki/M%C3%A9todos)
