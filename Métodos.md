@@ -22,7 +22,9 @@ Un conteo preciso del número de fragmentos activos permite terminar el algoritm
  2. En la etapa de búsqueda de bordes mínimos, el contador aumenta en uno para cada fragmento que tiene bordes salientes.
 
 De esta manera, al igual que Prim y Kruskal, usa el MST para calcular una ruta sin ciclos y eficaz con respecto a los pesos para moverse de un vértice a otro.
+
 ###Dijkstra
 El algoritmo de Dijkstra consiste en determinar la ruta más corta entre un nodo origen hacia los demás nodos, ya sea en un grafo o en un árbol. Para realizar este algoritmo, primero se marcan todos los vértices como no visitados. Se ingresa un vértice como el nodo origen, a partir de ese vértice todos los demás adyacentes se evalúan siguiendo un principio “greedy”, el cual asume que todos los caminos son óptimos. Entre todos los demás adyacentes, buscamos el más cercano a nuestro vértice origen, lo tomamos como punto intermedio y vemos si podemos llegar más rápido a través de este vértice a los demás. Después escogemos el siguiente más cercano con las distancias actualizadas y repetimos el proceso. Esto se repite hasta que el vértice no utilizado más cercano sea el destino. 
+
 ###Pathfinding
 Es el algoritmo de búsqueda del camino más corto. Pathfinding es un algoritmo de búsqueda “a ciegas”, realizan la búsqueda del objetivo desde el nodo dado y recorre todos los nodos posibles hasta llegar al destino, este tipo de algoritmo tiene un tiempo de ejecución de O(V+E), donde V es el número de vértices y E el número de aristas entre los nodos. El método de Pathfinding es un algoritmo que se basa en la conjetura de la ruta más corta dentro de la teoría de grafos, por lo que tiene cierta relación con algoritmos como Dijkstra.
