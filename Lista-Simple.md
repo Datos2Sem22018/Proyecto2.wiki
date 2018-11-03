@@ -1,0 +1,4 @@
+# Lista Simple Enlazada
+Usadas para almacenar y acceder de forma ordenada a los enemigos, puesto que cuando el atributo stamina llegue a 0 cuando entra en contacto con algún aliado, se elimine de la lista de enemigos, y que cuando hay una cierta cantidad de enemigos en la lista de enemigos, se gane la gema, esta lista de enemigos se toma en cuenta para el algoritmo genético y crear nuevos enemigos con nuevos atributos. 
+
+También es usada para almacenar la lista de aliados, puesto que también pueden morir, se elimina de la lista de aliados, y nos permite acceder de forma ordenada y secuencial a cada aliado para que se le aplique el algoritmo correspondiente a cada uno para el movimiento.
