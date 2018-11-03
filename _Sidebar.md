@@ -4,7 +4,7 @@
 
 **Planificación y Administración del Proyecto**
 
-* [Características, Historias de Usuario y Tareas]()
+* [Características, Historias de Usuario y Tareas](https://github.com/Datos2Sem22018/Proyecto2/wiki/Caracter%C3%ADsticas,-Historias-de-Usuario-y-Tareas)
 * [Distribución de Historias de Usuario por Criticalidad]()
 * [Plan de Iteraciones]()
 * [Asignación de Tareas por Miembro de Equipo]()
