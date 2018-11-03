@@ -14,7 +14,7 @@
 
 **Descripción de las Estructuras desarrolladas**
 * [Lista Simple]()
-* [Lista Doble]()
+* [Graph y Edgge]()
 
 **Descripción de los Algoritmos utilizados**
 * [Métodos]()
