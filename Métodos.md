@@ -20,4 +20,5 @@ Un conteo preciso del número de fragmentos activos permite terminar el algoritm
 
  1. Al comienzo del algoritmo, el contador de fragmentos activos se pone a cero.
  2. En la etapa de búsqueda de bordes mínimos, el contador aumenta en uno para cada fragmento que tiene bordes salientes.
+
 De esta manera, al igual que Prim y Kruskal, usa el MST para calcular una ruta sin ciclos y eficaz con respecto a los pesos para moverse de un vértice a otro.
