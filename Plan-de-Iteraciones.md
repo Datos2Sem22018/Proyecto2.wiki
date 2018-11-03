@@ -1,4 +1,4 @@
-# I iteración
+# I Iteración
 Se pretende que para la primera iteración el aliado sea capaz de dirigir a un único aliado haciendo uso de los botones arriba, abajo, derecha e izquierda para probar la funcionalidad de la interfaz, y el movimiento del aliado, además cuando este llegue a la base enemiga se determinará como ganada la partida.
 
 # II Iteración
