@@ -9,9 +9,9 @@ En el algoritmo de Boruvka, los fragmentos del árbol de expansión mínimo se c
 1. Al comienzo del algoritmo, cada vértice es un fragmento separado.
 2. En cada paso:
 
-  -Para cada fragmento, se determina el borde saliente con el peso mínimo.
+    -Para cada fragmento, se determina el borde saliente con el peso mínimo.
 
-  -Los bordes mínimos se agregan al árbol de expansión mínimo y se combinan los fragmentos correspondientes.
+    -Los bordes mínimos se agregan al árbol de expansión mínimo y se combinan los fragmentos correspondientes.
 
 3. El algoritmo termina cuando solo queda un fragmento o ningún fragmento tiene bordes salientes.
 La búsqueda de bordes salientes mínimos se puede realizar de forma independiente para cada fragmento. Por lo tanto, esta etapa de cómputos puede ser paralelizada eficientemente (incluyendo el uso del paralelismo masivo de aceleradores gráficos).
