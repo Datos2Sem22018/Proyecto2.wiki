@@ -17,7 +17,7 @@
 * [Graph y Edgge](https://github.com/Datos2Sem22018/Proyecto2/wiki/Graph-y-Edge)
 
 **Descripción de los Algoritmos utilizados**
-* [Métodos]()
+* [Métodos](https://github.com/Datos2Sem22018/Proyecto2/wiki/M%C3%A9todos)
 
 **Problemas Encontrados** 
 * [Bugs](https://github.com/Datos2Sem22018/Proyecto2/issues)
