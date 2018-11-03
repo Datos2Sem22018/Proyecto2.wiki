@@ -1,0 +1,2 @@
+### Graph
+Esta estructura es la que nos permite crear, almacenar y representar la matriz del tablero, cada número simboliza algún objeto u obstáculo y poder aplicar el algoritmo ávido correspondiente tomando en cuenta la matriz del tablero dada, y representado por un grado que debe ser conectado, no directo y con peso.
