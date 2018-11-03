@@ -1,10 +1,5 @@
 # Historias de Usuario, Características y Tareas 
 
-### Niveles
-
-* Característica 
-	* Historia de Usuario 
-		* Tarea
 
 ### Desarrollo
  
