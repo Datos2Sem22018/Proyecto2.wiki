@@ -1,10 +1,9 @@
 # Historias de Usuario, Características y Tareas 
-
- 
-
+### Niveles
 * Característica 
 	* Historia de Usuario 
-		* Tarea 
+		* Tarea
+ 
 * Tablero 
 
 	* Yo como jugador de LOG quiero un tablero que tenga una gema en la última casilla para finalizar la partida. 
