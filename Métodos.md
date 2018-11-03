@@ -1,0 +1,5 @@
+Árbol de expansión mínima (MST), es un árbol de expansión con un peso menor o igual al peso de cada árbol de expansión. El peso de un árbol de expansión es la suma de los pesos dados a cada borde del árbol de expansión y debe tener bordes (V-1) con V el número de vértices en el grafo dado.
+### Kruskal
+Es un algoritmo ávido. La opción es elegir el borde de peso más pequeño que no cause un ciclo en el MST construido hasta el momento. Por lo que va tomando las aristas que contengan el menor peso para añadirlo al MST. El algoritmo recibe el grafo que simboliza la matriz del tablero, y calcula el MST donde conecta todos los vértices sin formar un ciclo, y dando la ruta más eficaz conforme al peso.
+### Prim
+Es también un algoritmo ávido que devuelve el MST donde conecta de manera eficiente según los pesos de los vértices todos los vértices 
