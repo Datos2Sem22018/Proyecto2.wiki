@@ -8,11 +8,11 @@ Un grupo de bordes que conecta dos conjuntos de vértices en un gráfico se deno
 En el algoritmo de Boruvka, los fragmentos del árbol de expansión mínimo se construyen gradualmente al unir los bordes mínimos salientes de cada fragmento.
 1. Al comienzo del algoritmo, cada vértice es un fragmento separado.
 2. En cada paso:
-  Para cada fragmento, se determina el borde saliente con el peso mínimo.
-  Los bordes mínimos se agregan al árbol de expansión mínimo y se combinan los fragmentos correspondientes.
+  -Para cada fragmento, se determina el borde saliente con el peso mínimo.
+  -Los bordes mínimos se agregan al árbol de expansión mínimo y se combinan los fragmentos correspondientes.
 3. El algoritmo termina cuando solo queda un fragmento o ningún fragmento tiene bordes salientes.
 La búsqueda de bordes salientes mínimos se puede realizar de forma independiente para cada fragmento. Por lo tanto, esta etapa de cómputos puede ser paralelizada eficientemente (incluyendo el uso del paralelismo masivo de aceleradores gráficos).
 La fusión de fragmentos también se puede implementar en paralelo utilizando la versión paralela del algoritmo Union-Find (sistema de conjuntos disjuntos, permite decidir cuál de los fragmentos ya construidos contiene un vértice dado de la gráfica).
 Un conteo preciso del número de fragmentos activos permite terminar el algoritmo de Boruvka en un paso anterior en comparación con la descripción anterior:
-1. Al comienzo del algoritmo, el contador de fragmentos activos se pone a cero.
-2. En la etapa de búsqueda de bordes mínimos, el contador aumenta en uno para cada fragmento que tiene bordes salientes.
+ 1. Al comienzo del algoritmo, el contador de fragmentos activos se pone a cero.
+ 2. En la etapa de búsqueda de bordes mínimos, el contador aumenta en uno para cada fragmento que tiene bordes salientes.
