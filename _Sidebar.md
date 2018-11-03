@@ -10,7 +10,7 @@
 * [Asignación de Tareas por Miembro de Equipo](https://github.com/Datos2Sem22018/Proyecto2/wiki/Asignacion-de-HU-por-miembro-de-Equipo)
 
 **Diagrama de Clases**
-* [Diagrama]()
+* [Diagrama](https://github.com/Datos2Sem22018/Proyecto2/blob/master/Images/LOG.jpg)
 
 **Descripción de las Estructuras desarrolladas**
 * [Lista Simple](https://github.com/Datos2Sem22018/Proyecto2/wiki/Lista-Simple)
