@@ -1,8 +1,12 @@
 # Historias de Usuario, Características y Tareas 
+
 ### Niveles
+
 * Característica 
 	* Historia de Usuario 
 		* Tarea
+
+### Desarrollo
  
 * Tablero 
 
@@ -37,6 +41,7 @@
 		* Hacer que los objetos que representan los soldados, se sitúen de manera predeterminada en el extremo izquierdo en cada uno de los tableros. 
 
 	* Yo como jugador de LOG quiero que cada uno de los soldados tenga su propio comportamiento para que el juego sea más interactivo. 
+		
 		* Hacer un hilo por cada soldado para que se comporte cada uno singularmente. 
 	
 	* Yo como jugador de LOG quiero que cada soldado ocupe su propio lugar en el tablero para que simbolice su presencia en el juego. 
@@ -61,44 +66,76 @@
 * Movimiento de Soldados 
 
 	* Yo como jugador de LOG quiero que cada soldado llegue, usando el camino más corto, hacia el destino que he marcado para que cada uno dure el menor tiempo. 
-		* Aplicar el algoritmo correspondiente a cada soldado, para que donde esté busque la mejor ruta desde donde está. 
+		
+		* Aplicar el algoritmo correspondiente previamente desarrollado a cada soldado, para que donde este busque la mejor ruta desde donde está. 
 	
 	* Yo como jugador de LOG quiero que los soldados, cuando encuentren un enemigo, lo ataquen para eliminarlos y poder llegar al final del mapa. 
 
+		* Programar un método que localice los enemigos próximos a la posición actual del aliado
+		* Programar un método que baje la vida del aliado y del enemigo según la cantidad de golpes que recibe
+		* Eliminar el enemigo cuando su vida llegue a 0, eliminarlo tanto de la lógica como de la interfaz
+		* Habilitar el espacio donde el enemigo muere
+
 	* Yo como jugador de LOG quiero que los soldados sean capaces de usar poderes que escoja para atacar a los enemigos y obtener la gema para avanzar al siguiente nivel. 
 
+		* Diseñar una barra de ataques, para que el usuario pueda seleccionar el poder que va a utilizar
+		* Implementar el método que hace que reacciones el soldado según el poder seleccionado
+
 	* Yo como jugador de LOG quiero que los enemigos no se puedan desplazar y solo estén protegiendo la gema, para poder atacarlos por sorpresa. 
+		
+		* Hacer una "barrera de enemigos" que protejan la gema del ataque aliado. 
 
-	* Yo como jugador de LOG quiero que los enemigos puedan solo atacar vertical y horizontalmente dependiendo de dónde se ubique mi soldado atacando, para que sea más reto y se puedan defender. 
-
- 
+	
 
 * Enemigos 
 
 	* Yo como jugador de LoG quiero que exista un nivel de juego Fácil, que tenga como mínimo 5 enemigos, para que no sea tan difícil ganar 
+		
+		* Programar el nivel Fácil
 
 	* Yo como jugador de LoG quiero que exista un nivel de juego Medio, que tenga como mínimo 10 enemigos, para que no sea tan fácil ganar. 
+	
+		* Programar el nivel Medio
 
 	* Yo como jugador de Log quiero que exista un nivel de juego Difícil, que tenga como mínimo 20 jugadores, para que ganar resulte verdaderamente retador. 
 
+		* Programar el nivel Difícil 
+
 	* Yo como jugador quiero que los enemigos no se muevan por el mapa, sino que estén siempre en la base de la gema para poder localizarlos más fácilmente 
+
+		* Colocar los enemigos en la interfaz para que sean visibles para el jugador
 
 	* Yo como jugador de LOG quiero que los enemigos solo puedan atacar en vertical y horizontal. 
 
+		* Crear un método que ataque a los aliados una vez los encuentre cerca de él
+
 	* Yo como jugador de LOG quiero que cada enemigo tenga una barra de vida, que disminuya con los ataques de los soldados. 
+
+		* Disminuir la barra de vida, y que cuando llegue a 0 se elimine el enemigo
 
 	* Yo quiero que los enemigos sean creados mediante algún sistema que combine a los enemigos que sobrevivieron y cree nuevos enemigos más fuertes para tener más variedad de atacantes 
 
+		* Programar Algoritmos Geneticos
+		* Implementar el Algoritmo Genético
 * Barra de ataques 
 
 	* Yo como jugador de LOG quiero tener habilidades o ataques para los soldados aliados, que se desbloqueen con el paso de los niveles, para poder enfrentar a los enemigos del nivel actual 
+		
+		* Programar un contador que permita desbloquear los ataques según el nivel
+		* Diseñar y Programar las diferentes habilidades de los aliados
 
 	* Yo como jugador de LOG quiero que se desbloquen dos habilidades más por cada nivel que haya superado, para tener una variedad de ataques. 
 
 * LOG de Movimientos  
 
 	* Yo como jugador de LOG quiero poder visualizar que algoritmo se está usando para guiar los soldados a través del mapa, para obtener intimación relevante al juego 
-
+		
+		* Diseñar y Crear un minimapa, y visualizar los algoritmos de ruta que se están usando en el momento
+	
 	* Yo como jugador de LOG quiero que cuando los soldados están cerca de un mismo punto, se imprima una leyenda que indique que los soldados están reunidos. 
+	
+		* Programar un método que indique si los soldados están reunidos
 
 	* Yo como jugador de LOG quiero que, si los soldados logran detectar enemigos cerca, esto se me avisará por medio de la pantalla. 
+		
+		* Programar un método de proximidad que cumpla requerimientos anteriores
