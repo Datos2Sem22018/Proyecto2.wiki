@@ -1,3 +1,23 @@
-**Proyecto II-League of Gems
+**Proyecto II-League of Gems**
 
 * [Descripción](https://github.com/Datos2Sem22018/Proyecto2/wiki/Descripci%C3%B3n)
+
+**Planificación y Administración del Proyecto**
+
+* [Características, Historias de Usuario y Tareas]()
+* [Distribución de Historias de Usuario por Criticalidad]()
+* [Plan de Iteraciones]()
+* [Asignación de Tareas por Miembro de Equipo]()
+
+**Diagrama de Clases**
+* [Diagrama]()
+
+**Descripción de las Estructuras desarrolladas**
+* [Lista Simple]()
+* [Lista Doble]()
+
+**Descripción de los Algoritmos utilizados**
+* [Métodos]()
+
+**Problemas Encontrados** 
+* [Bugs]()
