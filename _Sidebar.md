@@ -20,4 +20,4 @@
 * [Métodos]()
 
 **Problemas Encontrados** 
-* [Bugs]()
+* [Bugs](https://github.com/Datos2Sem22018/Proyecto2/issues)
